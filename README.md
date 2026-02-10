@@ -19,8 +19,6 @@ This ensures all dependent services (DNS endpoints and load balancers) are avail
 
 ## Architecture Diagram
 
-The following diagram represents the complete **AWS 3-Tier Web Application Architecture** implemented in this project.
-
 ![AWS 3-Tier Architecture](architecture/3-tier-architecture.png)
 
 ### Architecture Overview
@@ -314,34 +312,5 @@ Amazon RDS (Private Subnets)
 - Security Groups
 - Route Tables
 - CloudWatch (default metrics)
-
----
-
-## Project Status
-
-✅ Completed  
-🚀 Production-ready 3-Tier Architecture  
-📌 Ready for Terraform, CI/CD, and Monitoring Enhancements
-
----
-
-## Future Enhancements
-
-- Infrastructure as Code using Terraform
-- HTTPS using ACM
-- CloudWatch alarms and dashboards
-- Auto-remediation using EventBridge + Lambda
-- CI/CD pipeline integration
-
----
-
-### Interview Note
-
-This project demonstrates:
-- Real-world cloud architecture
-- Security-first design
-- High availability
-- Scalability and self-healing concepts
-```
 
 ---
