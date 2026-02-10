@@ -42,7 +42,7 @@ This ensures all dependent services (DNS endpoints and load balancers) are avail
 
 The following diagram represents the complete **AWS 3-Tier Web Application Architecture** implemented in this project.
 
-![AWS 3-Tier Architecture](architecture/aws-3tier-architecture.png)
+![AWS 3-Tier Architecture](architecture/3-tier-architecture.png)
 
 ### Architecture Overview
 
