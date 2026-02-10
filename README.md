@@ -17,6 +17,24 @@ This ensures all dependent services (DNS endpoints and load balancers) are avail
 
 ---
 
+## Architecture Diagram
+
+The following diagram represents the complete **AWS 3-Tier Web Application Architecture** implemented in this project.
+
+![AWS 3-Tier Architecture](architecture/3-tier-architecture.png)
+
+### Architecture Overview
+
+- Users access the application via an **Internet-facing Application Load Balancer**
+- Traffic is routed to the **Web Layer Auto Scaling Group** in public subnets
+- Web servers forward requests to the **Internal Application Load Balancer**
+- Internal ALB distributes traffic to the **Application Layer Auto Scaling Group** in private subnets
+- Application servers securely communicate with **Amazon RDS (MySQL)** in private subnets
+- Security Groups enforce **strict tier-to-tier access**
+- Multi-AZ deployment ensures **high availability and fault tolerance**
+
+---
+
 ## AWS Region
 
 - **ap-south-1 (Mumbai)**
@@ -35,24 +53,6 @@ This ensures all dependent services (DNS endpoints and load balancers) are avail
 - Amazon RDS (MySQL)  
 - Security Groups  
 - CloudWatch (default monitoring)
-
----
-
-## Architecture Diagram
-
-The following diagram represents the complete **AWS 3-Tier Web Application Architecture** implemented in this project.
-
-![AWS 3-Tier Architecture](architecture/3-tier-architecture.png)
-
-### Architecture Overview
-
-- Users access the application via an **Internet-facing Application Load Balancer**
-- Traffic is routed to the **Web Layer Auto Scaling Group** in public subnets
-- Web servers forward requests to the **Internal Application Load Balancer**
-- Internal ALB distributes traffic to the **Application Layer Auto Scaling Group** in private subnets
-- Application servers securely communicate with **Amazon RDS (MySQL)** in private subnets
-- Security Groups enforce **strict tier-to-tier access**
-- Multi-AZ deployment ensures **high availability and fault tolerance**
 
 ---
 
