@@ -1,5 +1,22 @@
-
 # AWS 3-Tier Web Application Architecture
+
+## Architecture Diagram
+
+The diagram below shows the high-level design of the **AWS 3-tier web application architecture** implemented in this project.
+
+![AWS 3-Tier Architecture](architecture/3-tier-architecture.png)
+
+### Architecture Overview
+
+- Users access the application via an **Internet-facing Application Load Balancer**
+- Traffic is routed to the **Web Layer Auto Scaling Group** in public subnets
+- Web servers forward requests to the **Internal Application Load Balancer**
+- Internal ALB distributes traffic to the **Application Layer Auto Scaling Group** in private subnets
+- Application servers securely communicate with **Amazon RDS (MySQL)** in private subnets
+- Security Groups enforce **strict tier-to-tier access**
+- Multi-AZ deployment ensures **high availability and fault tolerance**
+
+---
 
 ## Project Overview
 
@@ -17,21 +34,6 @@ This ensures all dependent services (DNS endpoints and load balancers) are avail
 
 ---
 
-## Architecture Diagram
-
-![AWS 3-Tier Architecture](architecture/3-tier-architecture.png)
-
-### Architecture Overview
-
-- Users access the application via an **Internet-facing Application Load Balancer**
-- Traffic is routed to the **Web Layer Auto Scaling Group** in public subnets
-- Web servers forward requests to the **Internal Application Load Balancer**
-- Internal ALB distributes traffic to the **Application Layer Auto Scaling Group** in private subnets
-- Application servers securely communicate with **Amazon RDS (MySQL)** in private subnets
-- Security Groups enforce **strict tier-to-tier access**
-- Multi-AZ deployment ensures **high availability and fault tolerance**
-
----
 
 ## AWS Region
 
